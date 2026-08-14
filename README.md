@@ -1,3 +1,5 @@
+
+
 _(2015年1月1日)语盒、语电通作者已经停止开发此项目了,详见[这里](http://bbs.yuchs.com/read.php?tid=2653)，请大家多多支持BB10_
 
 _(2015年3月14日)随着Google Code的关闭，语盒项目整体迁移到Github，虽然已经不开发了，至少不能让他没有了。所有的wiki文档的格式完全变了，导致阅读有些困难，我只手动格式化了这个页面，如果其他文档页面格式混乱，还请海涵_
@@ -12,7 +14,7 @@ _(2015年3月14日)随着Google Code的关闭，语盒项目整体迁移到Githu
   [版本更新内容](https://github.com/yuchting/yuchbox/wiki/Promote_list) | [安装、更新方法](https://github.com/yuchting/yuchbox/wiki/Update_Method) | [历史版本下载](https://github.com/yuchting/yuchbox/releases)
   
   * 服务器：（自架服务器需要下载）
-[服务器-JRE环境(3.0M)](https://github.com/yuchting/yuchbox/releases/download/1.16.2085/yuchsbox_server_1.16.2085.1.zip) | <b>1.16.2085.1</b> 版本(支持Windows、GNU/Linux、MacOS) <b>需要[下载JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)</b>
+[服务器-JRE环境(3.0M)](https://github.com/yuchting/yuchbox/releases/download/1.16.2085/yuchsbox_server_1.16.2085.1.zip) | <b>1.16.2085.1</b> 版本(支持Windows、GNU/Linux、MacOS) <b>需要[下载JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html)</b>。下载解压后，运行 `java -jar svr.jar frame` 即可启动。
 
   * 客户端(<b>OTA安装</b>，请手机浏览器访问 [http://ota.yuchs.com](http://ota.yuchs.com/))。<font color='red'>（旧版本更新需要<b>卸载之前的1.12.1833版本</b>；自架服务器的朋友服务器程序需要更新到最新）</font>
 <table> 
